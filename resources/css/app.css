@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1565c0;
+  --primary-hover: #0d47a1;
+
+  --success: #2e7d32;
+
+  --warning: #fb8c00;
+
+  --danger: #d32f2f;
+
+  --background: #f5f7fa;
+
+  --card: #ffffff;
+
+  --text: #263238;
+}
